@@ -21,7 +21,7 @@
         <span class="lang-knob" aria-hidden="true" style="transform: translateX({{ if eq $p.Site.Language.Lang "en" }}100%{{ else }}0{{ end }})"></span>
         {{ range .Site.Languages }}
           {{- $lang := . -}}
-          {{- $target := ($lang.Lang | relLangURL) -}}
+          {{- $target := cond (eq $lang.Lang "en") "/en/" "/" -}}
           {{- if eq $lang.Lang $p.Site.Language.Lang -}}
             {{- $target = $p.Permalink -}}
           {{- else -}}

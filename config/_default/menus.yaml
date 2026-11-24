@@ -11,17 +11,17 @@ main:
   #  url: post
   #  weight: 20
   - name: Team
-    url: team
+    url: team/
     weight: 30
     params:
       icon: people
   - name: Projects
-    url: projects
+    url: projects/
     weight: 40
     params:
       icon: grid
   - name: Publications
-    url: publications
+    url: publications/
     weight: 50
     params:
       icon: file-text

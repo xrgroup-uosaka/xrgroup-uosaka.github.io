@@ -40,7 +40,7 @@ Iwai Lab, [Graduate School of Engineering Science](https://www.es.osaka-u.ac.jp/
 
 ### Lab History
 
-Our laboratory traces its origins back to the Yoshifumi Sakurai Laboratory, which was established in 1962. For more details on our history, please refer to [here](history).
+Our laboratory traces its origins back to the Yoshifumi Sakurai Laboratory, which was established in 1962. For more details on our history, please refer to [here](history/).
 
 </div>
 </div>
