@@ -47,6 +47,7 @@ Yusuke Imoto, Takashi Amesaka, Daisuke Iwai, “Airflow Measurement for Interact
 1. [Keynote] Daisuke Iwai, "When Light Becomes Matter: Perceptual Material Transformation in Projection Mapping," Laser Display and Lighting Conference, LDC1-2, Pacifico Yokohama Conference Center, 21 Apr. 2026.
 1. [Invited Talk] Tomoya Nakamura "Lensless imaging with diffusion models," International Symposium on Imaging, Sensing, and Optical Memory 2026 (ISOM'26), Hamamatsu, Oct. 2026.
 1. [Invited Talk] Tomoya Nakamura "Lensless imaging with denoising diffusion null-space model," SPIE/COS Photonics Asia 2026 (Holography, Diffractive Optics, and Applications XVI), Nantong, China, Oct. 2026.
+1. [Invited Talk] Tomoya Nakamura "Lensless imaging with denoising diffusion null-space model," SPIE/COS Photonics Asia 2026 (Holography, Diffractive Optics, and Applications XVI), Nantong, China, Oct. 2026.
 
 ***
 
