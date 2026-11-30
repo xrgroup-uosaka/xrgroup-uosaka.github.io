@@ -98,7 +98,7 @@ Yuxuan Sun, Liwei Chan, Takashi Amesaka, Yuta Sugiura, "AirHook: Simulating 3D S
 1. [Keynote] Daisuke Iwai, "When Light Becomes Matter: Perceptual Material Transformation in Projection Mapping," Laser Display and Lighting Conference, LDC1-2, Pacifico Yokohama Conference Center, 21 Apr. 2026.
 1. [Invited Talk] Tomoya Nakamura "Lensless imaging with diffusion models," International Symposium on Imaging, Sensing, and Optical Memory 2026 (ISOM'26), Hamamatsu, Oct. 2026.
 1. [Invited Talk] Tomoya Nakamura "Lensless imaging with denoising diffusion null-space model," SPIE/COS Photonics Asia 2026 (Holography, Diffractive Optics, and Applications XVI), Nantong, China, Oct. 2026.
-1. [Invited Talk] Tomoya Nakamura "Optical and Algorithmic Design for Lensless imaging," PIFI DAY 2026: Frontiers and Interdisciplinary Seminar of Photonics, Xi'an, China, Nov. 2026.
+1. [Invited Talk] Tomoya Nakamura "Optical and Algorithmic Design for Lensless Imaging," PIFI DAY 2026: Frontiers and Interdisciplinary Seminar of Photonics, Xi'an, China, Nov. 2026.
 1. [招待講演] 中村友哉, "光学的符号化撮像法とレンズレスイメージング," 視覚情報学講演会－光波センシングと計算イメージングが創出する次世代の視覚情報基盤技術－, 2026. (2026年3月4日)
 1. [招待講演] 雨坂宇宙, "身体装着型デバイスからユーザを理解するためのインタフェース開発," 電子情報通信学会 総合大会－環境認識のためのセンサデータ処理技術とその応用－, 2026. (2026年3月12日)
 1. [招待講演] 岩井大輔, “映えないプロジェクションマッピングと質感リアリズムの追及,” Photonics Day 2026, 大阪大学フォトニクスセンター, 2026年3月5日.
