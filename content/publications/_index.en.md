@@ -41,7 +41,8 @@ Yusuke Imoto, Takashi Amesaka, Daisuke Iwai, “Airflow Measurement for Interact
 1. Hodaka Kawachi, José Reinaldo Cunha Santos A. V. Silva Neto, Yasushi Yagi, Hajime Nagahara, and Tomoya Nakamura, "Single-Image Depth from Defocus with Coded Aperture and Diffusion Posterior Sampling," IEEE International Conference on Computational Photography (ICCP), poster presentation, Princeton, New Jersey, USA, Jul. 2026.
 1. José Reinaldo Cunha Santos A. V. Silva Neto, Hodaka Kawachi, Yasushi Yagi, and Tomoya Nakamura, "Null-Space Diffusion Distillation Unlocks Speed, Fidelity and Realism in Lensless Imaging," IEEE International Conference on Computational Photography (ICCP), oral presentation, Princeton, New Jersey, USA, Jul. 2026, pp. 1-11.
 1. Yusuke Imoto, Takashi Amesaka, and Daisuke Iwai, “AeroPixels: Repurposing Ubiquitous Displays as Imperceptible Schlieren Light Sources for Airflow Interaction,” In Proceedings of the ACM Symposium on User Interface Software and Technology (UIST), Article No. 90, pp. 1-12, 2026.
-1. Michihiro Kishi, Takashi Amesaka, and Daisuke Iwai, “Weight Perception Modulation via Directional Vibration on the Fingernail,” In Proceedings of AsiaHaptics 2026, Incheon, Korea, November 2026.
+1. Michihiro Kishi, Takashi Amesaka, and Daisuke Iwai, “Weight Perception Modulation via Directional Vibration 
+on the Fingernail,” In Proceedings of AsiaHaptics 2026, Incheon, Korea, November 2026.
 
 #### Talks
 1. [Invited Talk] Tomoya Nakamura, Tomoyoshi Shimobaba, Yuichi Kozawa,  Mohamad Ammar Alsherfawi Aljazaerly, and Tatsuki Tahara, "Coded Imaging under Natural Light via Incoherent Digital Holography and Lensless Optics," SPIE Photonics West (Practical Holography XXXX: Displays, Materials, and Applications), 13917-23, San Francisco, California, USA, Jan. 2026.
