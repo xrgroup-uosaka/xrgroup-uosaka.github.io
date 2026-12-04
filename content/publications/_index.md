@@ -32,7 +32,7 @@ Yuxuan Sun, Liwei Chan, Takashi Amesaka, Yuta Sugiura, "AirHook: Simulating 3D S
 1. **大阪大学賞**<br>
 中村友哉 (2026年11月27日)
 1. **ハプティクス研究委員会研究発表賞**<br>
-岸道大, 雨坂宇宙, 岩井大輔, “爪表面への方向性振動提示による重量知覚変調手法,” 日本バーチャルリアリティ学会研究報告, Vol. 31, No.HAP01, pp. 32-35, 2026. (2026年11月30日)
+◯岸道大, 雨坂宇宙, 岩井大輔, “爪表面への方向性振動提示による重量知覚変調手法,” 日本バーチャルリアリティ学会研究報告, Vol. 31, No.HAP01, pp. 32-35, 2026. (2026年11月30日)
 
 #### 著書
 1. Iwai, D., Itoh, Y. (2026). Augmenting Reality with Shitsukan. In: Nishida, S., Nishino, K. (eds) Shitsukan—Understanding and Manipulating Material and Quality Perception. Springer, Singapore.
