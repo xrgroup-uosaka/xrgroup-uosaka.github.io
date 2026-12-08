@@ -31,6 +31,8 @@ Yuxuan Sun, Liwei Chan, Takashi Amesaka, Yuta Sugiura, "AirHook: Simulating 3D S
 暮坪 秀哉, 雨坂 宇宙, Fengzhou Liang, Tian Min, 杉浦 裕太, 岩井 大輔,"カメラ及びIMUセンサ搭載ヒアラブルデバイスを用いた装着者の三次元姿勢推定" マルチメディア，分散，協調とモバイル(DICOMO2026)シンポジウム, pp. 770 - 778（2026年6月26日）
 1. **大阪大学賞**<br>
 中村友哉 (2026年11月27日)
+1. **ハプティクス研究委員会研究発表賞**<br>
+◯岸道大, 雨坂宇宙, 岩井大輔, “爪表面への方向性振動提示による重量知覚変調手法,” 日本バーチャルリアリティ学会研究報告, Vol. 31, No.HAP01, pp. 32-35, 2026. (2026年11月30日)
 
 #### 著書
 1. Iwai, D., Itoh, Y. (2026). Augmenting Reality with Shitsukan. In: Nishida, S., Nishino, K. (eds) Shitsukan—Understanding and Manipulating Material and Quality Perception. Springer, Singapore.
@@ -61,6 +63,8 @@ Yuxuan Sun, Liwei Chan, Takashi Amesaka, Yuta Sugiura, "AirHook: Simulating 3D S
 1. Hodaka Kawachi, José Reinaldo Cunha Santos A. V. Silva Neto, Yasushi Yagi, Hajime Nagahara, and Tomoya Nakamura, "Single-Image Depth from Defocus with Coded Aperture and Diffusion Posterior Sampling," IEEE International Conference on Computational Photography (ICCP), poster presentation, Princeton, New Jersey, USA, Jul. 2026.
 1. José Reinaldo Cunha Santos A. V. Silva Neto, Hodaka Kawachi, Yasushi Yagi, and Tomoya Nakamura, "Null-Space Diffusion Distillation Unlocks Speed, Fidelity and Realism in Lensless Imaging," IEEE International Conference on Computational Photography (ICCP), oral presentation, Princeton, New Jersey, USA, Jul. 2026, pp. 1-11.
 1. Yusuke Imoto, Takashi Amesaka, and Daisuke Iwai, “AeroPixels: Repurposing Ubiquitous Displays as Imperceptible Schlieren Light Sources for Airflow Interaction,” In Proceedings of the ACM Symposium on User Interface Software and Technology (UIST), Article No. 90, pp. 1-12, 2026.
+1. Michihiro Kishi, Takashi Amesaka, and Daisuke Iwai, “Weight Perception Modulation via Directional Vibration 
+on the Fingernail,” In Proceedings of AsiaHaptics 2026, Incheon, Korea, November 2026.
 
 #### 国内会議
 1. 向井拓海, 有川安信, 中村友哉, 山田龍弥, Alessio Morace, Lan Zechen, 岩本晃史, 藤岡慎介, 兒玉了祐, "マルチモードファイバーイメージングを用いた超高解像度中性子計測システムの開発," レーザー学会学術講演会第46回年次大会, C04-13p-IV-04, 2026.
@@ -98,6 +102,7 @@ Yuxuan Sun, Liwei Chan, Takashi Amesaka, Yuta Sugiura, "AirHook: Simulating 3D S
 1. [Keynote] Daisuke Iwai, "When Light Becomes Matter: Perceptual Material Transformation in Projection Mapping," Laser Display and Lighting Conference, LDC1-2, Pacifico Yokohama Conference Center, 21 Apr. 2026.
 1. [Invited Talk] Tomoya Nakamura "Lensless imaging with diffusion models," International Symposium on Imaging, Sensing, and Optical Memory 2026 (ISOM'26), Hamamatsu, Oct. 2026.
 1. [Invited Talk] Tomoya Nakamura "Lensless imaging with denoising diffusion null-space model," SPIE/COS Photonics Asia 2026 (Holography, Diffractive Optics, and Applications XVI), Nantong, China, Oct. 2026.
+1. [Invited Talk] Tomoya Nakamura "Optical and Algorithmic Design for Lensless Imaging," PIFI DAY 2026: Frontiers and Interdisciplinary Seminar of Photonics, Xi'an, China, Nov. 2026.
 1. [招待講演] 中村友哉, "光学的符号化撮像法とレンズレスイメージング," 視覚情報学講演会－光波センシングと計算イメージングが創出する次世代の視覚情報基盤技術－, 2026. (2026年3月4日)
 1. [招待講演] 雨坂宇宙, "身体装着型デバイスからユーザを理解するためのインタフェース開発," 電子情報通信学会 総合大会－環境認識のためのセンサデータ処理技術とその応用－, 2026. (2026年3月12日)
 1. [招待講演] 岩井大輔, “映えないプロジェクションマッピングと質感リアリズムの追及,” Photonics Day 2026, 大阪大学フォトニクスセンター, 2026年3月5日.

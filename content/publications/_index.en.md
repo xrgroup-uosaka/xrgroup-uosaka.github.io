@@ -41,12 +41,15 @@ Yusuke Imoto, Takashi Amesaka, Daisuke Iwai, “Airflow Measurement for Interact
 1. Hodaka Kawachi, José Reinaldo Cunha Santos A. V. Silva Neto, Yasushi Yagi, Hajime Nagahara, and Tomoya Nakamura, "Single-Image Depth from Defocus with Coded Aperture and Diffusion Posterior Sampling," IEEE International Conference on Computational Photography (ICCP), poster presentation, Princeton, New Jersey, USA, Jul. 2026.
 1. José Reinaldo Cunha Santos A. V. Silva Neto, Hodaka Kawachi, Yasushi Yagi, and Tomoya Nakamura, "Null-Space Diffusion Distillation Unlocks Speed, Fidelity and Realism in Lensless Imaging," IEEE International Conference on Computational Photography (ICCP), oral presentation, Princeton, New Jersey, USA, Jul. 2026, pp. 1-11.
 1. Yusuke Imoto, Takashi Amesaka, and Daisuke Iwai, “AeroPixels: Repurposing Ubiquitous Displays as Imperceptible Schlieren Light Sources for Airflow Interaction,” In Proceedings of the ACM Symposium on User Interface Software and Technology (UIST), Article No. 90, pp. 1-12, 2026.
+1. Michihiro Kishi, Takashi Amesaka, and Daisuke Iwai, “Weight Perception Modulation via Directional Vibration 
+on the Fingernail,” In Proceedings of AsiaHaptics 2026, Incheon, Korea, November 2026.
 
 #### Talks
 1. [Invited Talk] Tomoya Nakamura, Tomoyoshi Shimobaba, Yuichi Kozawa,  Mohamad Ammar Alsherfawi Aljazaerly, and Tatsuki Tahara, "Coded Imaging under Natural Light via Incoherent Digital Holography and Lensless Optics," SPIE Photonics West (Practical Holography XXXX: Displays, Materials, and Applications), 13917-23, San Francisco, California, USA, Jan. 2026.
 1. [Keynote] Daisuke Iwai, "When Light Becomes Matter: Perceptual Material Transformation in Projection Mapping," Laser Display and Lighting Conference, LDC1-2, Pacifico Yokohama Conference Center, 21 Apr. 2026.
 1. [Invited Talk] Tomoya Nakamura "Lensless imaging with diffusion models," International Symposium on Imaging, Sensing, and Optical Memory 2026 (ISOM'26), Hamamatsu, Oct. 2026.
 1. [Invited Talk] Tomoya Nakamura "Lensless imaging with denoising diffusion null-space model," SPIE/COS Photonics Asia 2026 (Holography, Diffractive Optics, and Applications XVI), Nantong, China, Oct. 2026.
+1. [Invited Talk] Tomoya Nakamura "Optical and Algorithmic Design for Lensless Imaging," PIFI DAY 2026: Frontiers and Interdisciplinary Seminar of Photonics, Xi'an, China, Nov. 2026.
 
 ***
 
