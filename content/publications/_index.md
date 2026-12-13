@@ -33,7 +33,7 @@ Yuxuan Sun, Liwei Chan, Takashi Amesaka, Yuta Sugiura, "AirHook: Simulating 3D S
 中村友哉 (2026年11月27日)
 1. **ハプティクス研究委員会 研究発表賞**<br>
 ◯岸道大, 雨坂宇宙, 岩井大輔, “爪表面への方向性振動提示による重量知覚変調手法,” 日本バーチャルリアリティ学会研究報告, Vol. 31, No.HAP01, pp. 32-35, 2026. (2026年11月30日)
-1. **Dentsu Lab Tokyo賞**<br>
+1. **Dentsu Lab Tokyo賞(企業賞)**<br>
 暮坪 秀哉, 雨坂 宇宙, Fengzhou Liang, Tian Min, 杉浦 裕太, 岩井 大輔,"カメラ及びIMUセンサ搭載ヒアラブルデバイスを用いた装着者の三次元姿勢推定" マルチメディア，分散，協調とモバイル(DICOMO2026)シンポジウム, pp. 770 - 778（2026年6月26日）
 
 #### 著書
