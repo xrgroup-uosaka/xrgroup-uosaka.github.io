@@ -34,7 +34,7 @@ Yuxuan Sun, Liwei Chan, Takashi Amesaka, Yuta Sugiura, "AirHook: Simulating 3D S
 1. **ハプティクス研究委員会 研究発表賞**<br>
 ◯岸道大, 雨坂宇宙, 岩井大輔, “爪表面への方向性振動提示による重量知覚変調手法,” 日本バーチャルリアリティ学会研究報告, Vol. 31, No.HAP01, pp. 32-35, 2026. (2026年11月30日)
 1. **Dentsu Lab Tokyo賞(企業賞)**<br>
-清水 聖也，森田 崇文，上堀 まい，伊藤 雄一，岩井 大輔，雨坂 宇宙, "TasteFlow Tube: 空気層による味溶液のセグメント化を用いた時系列液体味覚提示," 第34回インタラクティブシステムとソフトウェアに関するワークショップ(WISS2026) 予稿集, pp.141-148, 2026. (2026年12月11日)
+◯清水 聖也，森田 崇文，上堀 まい，伊藤 雄一，岩井 大輔，雨坂 宇宙, "TasteFlow Tube: 空気層による味溶液のセグメント化を用いた時系列液体味覚提示," 第34回インタラクティブシステムとソフトウェアに関するワークショップ(WISS2026) 予稿集, pp.141-148, 2026. (2026年12月11日)
 
 #### 著書
 1. Iwai, D., Itoh, Y. (2026). Augmenting Reality with Shitsukan. In: Nishida, S., Nishino, K. (eds) Shitsukan—Understanding and Manipulating Material and Quality Perception. Springer, Singapore.
