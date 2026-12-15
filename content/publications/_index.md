@@ -35,7 +35,6 @@ Yuxuan Sun, Liwei Chan, Takashi Amesaka, Yuta Sugiura, "AirHook: Simulating 3D S
 ◯岸道大, 雨坂宇宙, 岩井大輔, “爪表面への方向性振動提示による重量知覚変調手法,” 日本バーチャルリアリティ学会研究報告, Vol. 31, No.HAP01, pp. 32-35, 2026. (2026年11月30日)
 1. **Dentsu Lab Tokyo賞(企業賞)**<br>
 清水 聖也, 森田 崇文, 上堀 まい, 伊藤 雄一, 岩井 大輔, 雨坂 宇宙, "TasteFlow Tube: 空気層による味溶液のセグメント化を用いた時系列液体味覚提示," 第34回インタラクティブシステムとソフトウェアに関するワークショップ(WISS2026) 予稿集, pp.141-148, 2026. (2026年12月11日)
-1. Banjou Tahara, Daisuke Iwai, "Surface Relief Representation via High-Speed Layered Projection Synchronized with Circular Micro-Vibration", Proceedings of the SIGGRAPH Asia 2026 Posters, Association for Computing Machinery (ACM), 2026, DOI: 10.1145/3829333.3847881.
 
 #### 著書
 1. Iwai, D., Itoh, Y. (2026). Augmenting Reality with Shitsukan. In: Nishida, S., Nishino, K. (eds) Shitsukan—Understanding and Manipulating Material and Quality Perception. Springer, Singapore.
@@ -49,6 +48,7 @@ Yuxuan Sun, Liwei Chan, Takashi Amesaka, Yuta Sugiura, "AirHook: Simulating 3D S
 1. Yuxuan Sun, Tian Min, Liwei Chan, Takashi Amesaka, and Yuta Sugiura. 2026. AirHook: Simulating Multi-directional Wind Around Ears to Enhance Presence in VR, Proceedings of the ACM on Human-Computer Interaction (PACMHCI), Vol. 10, No. 5, 2026.
 1. Shigeru Fujiwara, Hodaka Kawachi, José Reinaldo Cunha Santos A. V. Silva Neto, Yasushi Yagi, and Tomoya Nakamura, "Deep lensless imaging with non-iterative output-constraint satisfaction," Optics Express, Vol. 34, No. 20, pp. 37137-37151 (2026).
 1. Keita Ueno, Kazuyuki Niki, Hiroyuki Tanaka, Takeshi Okuda, Daisuke Iwai, Kosuke Sato, Yasuo Naito, Toshinori Ito, and Ryouhei Ishii, “Immediate anxiety-reducing effects of multisensory virtual reality reminiscence therapy in older adults with a wide range of cognitive functions: a pilot study using electrophysiological measures,” Frontiers in Aging Neuroscience, Volume 18, Article 1958403, 2026.
+1. Banjou Tahara, Daisuke Iwai, "Surface Relief Representation via High-Speed Layered Projection Synchronized with Circular Micro-Vibration", Proceedings of the SIGGRAPH Asia 2026 Posters, Association for Computing Machinery (ACM), 2026, DOI: 10.1145/3829333.3847881.
 
 #### 国際会議
 1. Hiroki Kusuyama, Tomoya Nakamura, Daisuke Iwai, "Coded aperture optimization for mitigating aberration in large-format Fresnel lens towards shadowless projection mapping," Proc. SPIE 13821, Optical Architectures for Displays and Sensing in Augmented, Virtual, and Mixed Reality (AR, VR, MR) VII, 1382106 (4 pages) (5 March 2026)
