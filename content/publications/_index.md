@@ -68,7 +68,7 @@ Yuxuan Sun, Liwei Chan, Takashi Amesaka, Yuta Sugiura, "AirHook: Simulating 3D S
 1. Michihiro Kishi, Takashi Amesaka, and Daisuke Iwai, “Weight Perception Modulation via Directional Vibration 
 on the Fingernail,” In Proceedings of AsiaHaptics 2026, Incheon, Korea, November 2026.
 1. Shuya Kuretsubo, Takashi Amesaka, Fengzhou Liang, Tian Min, Yuta Sugiura, and Daisuke Iwai, “Evaluating Camera-Augmented Hearables for 3D Human Pose Estimation in Simulation,” In Proceedings of SIGGRAPH Asia 2026 Posters, Kuala Lumpur, Malaysia, December 2026.
-1. Banjou Tahara, Daisuke Iwai, "Surface Relief Representation via High-Speed Layered Projection Synchronized with Circular Micro-Vibration", Proceedings of the SIGGRAPH Asia 2026 Posters, Association for Computing Machinery (ACM), 2026, DOI: 10.1145/3829333.3847881.
+1. Banjou Tahara, Daisuke Iwai, "Surface Relief Representation via High-Speed Layered Projection Synchronized with Circular Micro-Vibration",  In Proceedings of SIGGRAPH Asia 2026 Posters, Kuala Lumpur, Malaysia, December 2026.
 
 #### 国内会議
 1. 向井拓海, 有川安信, 中村友哉, 山田龍弥, Alessio Morace, Lan Zechen, 岩本晃史, 藤岡慎介, 兒玉了祐, "マルチモードファイバーイメージングを用いた超高解像度中性子計測システムの開発," レーザー学会学術講演会第46回年次大会, C04-13p-IV-04, 2026.
