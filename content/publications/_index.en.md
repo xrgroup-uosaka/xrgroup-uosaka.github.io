@@ -52,6 +52,9 @@ on the Fingernail,” In Proceedings of AsiaHaptics 2026, Incheon, Korea, Novemb
 1. [Invited Talk] Tomoya Nakamura "Lensless imaging with denoising diffusion null-space model," SPIE/COS Photonics Asia 2026 (Holography, Diffractive Optics, and Applications XVI), Nantong, China, Oct. 2026.
 1. [Invited Talk] Tomoya Nakamura "Optical and Algorithmic Design for Lensless Imaging," PIFI DAY 2026: Frontiers and Interdisciplinary Seminar of Photonics, Xi'an, China, Nov. 2026.
 
+#### 国際会議
+1. Banjou Tahara, Daisuke Iwai, "Surface Relief Representation via High-Speed Layered Projection Synchronized with Circular Micro-Vibration", Proceedings of the SIGGRAPH Asia 2026 Posters, Association for Computing Machinery (ACM), 2026, DOI: 10.1145/3829333.3847881.
+
 ***
 
 ### 2025
