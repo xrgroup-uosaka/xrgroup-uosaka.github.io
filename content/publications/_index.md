@@ -97,7 +97,7 @@ on the Fingernail,” In Proceedings of AsiaHaptics 2026, Incheon, Korea, Novemb
 1. 有川安信, 白神宏之, 中村友哉, 山田俊樹, 大友明, 中嶋誠, 加藤康作, 山田龍弥, 向井拓海, 芦原翔, A. Morace, 岩本晃史, 余語覚文, 兒玉了祐, "レーザー核融合燃焼計測のための超高解像 度超高速中性子イメージング," 高速度イメージングとフォトニクスに関する総合シンポジウム, 10-1, Oct. 2026.
 1. 清水 聖也, 森田 崇文, 上堀 まい, 伊藤 雄一, 岩井 大輔, 雨坂 宇宙, "TasteFlow Tube: 空気層による味溶液のセグメント化を用いた時系列液体味覚提示," 第34回インタラクティブシステムとソフトウェアに関するワークショップ(WISS2026) 予稿集, pp.141-148, 2026.
 1. 中村友哉, "単一の振幅マスクによる縞走査レンズレスイメージング," Optics & Photonics Japan 2026, 16aPD2, 浜松, Dec. 2026.
-1. Shiva Sinaei, Hang-Yun Chi, Hodaka Kawachi, Daisuke Iwai, Tomoya Nakamura, "Panoramic Scene Imaging from Transparent Spherical Shell Reflections,"
+1. Shiva Sinaei, Hang-Yun Chi, Hodaka Kawachi, Daisuke Iwai, Tomoya Nakamura, "Panoramic Scene Imaging from Transparent Spherical Shell Reflections," Optics & Photonics Japan 2026, 18aE7, 浜松, Dec. 2026.
 
 #### 解説記事
 1. 日浦慎作, 岩井大輔, 黒木忍, 延原章平, 溝上陽子, 南本敬史, “質感研究プロジェクトにおける3Dプリンター活用とその効果,” AMフューチャー, Vol.2, No.1, pp. 57-62, 2026.
