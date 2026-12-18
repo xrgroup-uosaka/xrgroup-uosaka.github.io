@@ -99,6 +99,7 @@ on the Fingernail,” In Proceedings of AsiaHaptics 2026, Incheon, Korea, Novemb
 1. 中村友哉, "単一の振幅マスクによる縞走査レンズレスイメージング," Optics & Photonics Japan 2026, 16aPD2, 浜松, Dec. 2026.
 1. Shiva Sinaei, Hang-Yun Chi, Hodaka Kawachi, Daisuke Iwai, Tomoya Nakamura, "Panoramic Scene Imaging from Transparent Spherical Shell Reflections," Optics & Photonics Japan 2026, 18aE7, 浜松, Dec. 2026.
 1. 藤原 慈, 河内 穂高, Jose Reinaldo Cunha Santos A V Silva Neto, 八木 康史, 中村 友哉, "深層レンズレスイメージングにおける出力制約モジュール," Optics & Photonics Japan 2026 (AI Optics シンポジウム), 17aGS4, 浜松, Dec. 2026.
+1. 藤原 慈, 河内 穂高, Jose Reinaldo Cunha Santos A V Silva Neto, 八木 康史, 中村 友哉, "深層レンズレスイメージングにおける出力制約モジュール," Optics & Photonics Japan 2026 (AI Optics シンポジウム), 17aGS4, 浜松, Dec. 2026.
 
 #### 解説記事
 1. 日浦慎作, 岩井大輔, 黒木忍, 延原章平, 溝上陽子, 南本敬史, “質感研究プロジェクトにおける3Dプリンター活用とその効果,” AMフューチャー, Vol.2, No.1, pp. 57-62, 2026.
