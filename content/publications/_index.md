@@ -35,7 +35,8 @@ Yuxuan Sun, Liwei Chan, Takashi Amesaka, Yuta Sugiura, "AirHook: Simulating 3D S
 ◯岸道大, 雨坂宇宙, 岩井大輔, “爪表面への方向性振動提示による重量知覚変調手法,” 日本バーチャルリアリティ学会研究報告, Vol. 31, No.HAP01, pp. 32-35, 2026. (2026年11月30日)
 1. **Dentsu Lab Tokyo賞(企業賞)**<br>
 清水 聖也, 森田 崇文, 上堀 まい, 伊藤 雄一, 岩井 大輔, 雨坂 宇宙, "TasteFlow Tube: 空気層による味溶液のセグメント化を用いた時系列液体味覚提示," 第34回インタラクティブシステムとソフトウェアに関するワークショップ(WISS2026) 予稿集, pp.141-148, 2026. (2026年12月11日)
-1. 早形友希, 長原一, 岩井大輔, 中村友哉, "密着型三次元画像スキャナの実現に向けた微分可能な屈折率分布型レンズシミュレータの開発", Optics & Photonics Japan 2026, 17pE14, 浜松, Dec. 2026.
+1. **OPJ優秀講演賞**<br>
+早形友希, 長原一, 岩井大輔, 中村友哉, "密着型三次元画像スキャナの実現に向けた微分可能な屈折率分布型レンズシミュレータの開発", Optics & Photonics Japan 2026, 17pE14, 浜松, Dec. 2026.
 
 #### 著書
 1. Iwai, D., Itoh, Y. (2026). Augmenting Reality with Shitsukan. In: Nishida, S., Nishino, K. (eds) Shitsukan—Understanding and Manipulating Material and Quality Perception. Springer, Singapore.
