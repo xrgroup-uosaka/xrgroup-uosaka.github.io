@@ -46,7 +46,8 @@ on the Fingernail,” In Proceedings of AsiaHaptics 2026, Incheon, Korea, Novemb
 1. Shuya Kuretsubo, Takashi Amesaka, Fengzhou Liang, Tian Min, Yuta Sugiura, and Daisuke Iwai, “Evaluating Camera-Augmented Hearables for 3D Human Pose Estimation in Simulation,” In Proceedings of SIGGRAPH Asia 2026 Posters, Kuala Lumpur, Malaysia, December 2026.
 1. Banjou Tahara, Daisuke Iwai, "Surface Relief Representation via High-Speed Layered Projection Synchronized with Circular Micro-Vibration," In Proceedings of SIGGRAPH Asia 2026 Posters, Kuala Lumpur, Malaysia, December 2026.
 1. Koyo Nakashima, Shiva Sinaei, Hiroki Kusuyama, Daisuke Iwai, Tomoya Nakamura. "Direct Hologram Capture Using a Fresnel Lensless Camera for Holographic Telepresence," In Proceedings of SIGGRAPH Asia 2026 Posters, Kuala Lumpur, Malaysia, December 2026.
-1. Tomoki Hayakata, Hajime Nagahara, Daisuke Iwai, Tomoya Nakamura. ""
+1. Tomoki Hayakata, Hajime Nagahara, Daisuke Iwai, Tomoya Nakamura. "Differentiable Gradient-Index-Lens Simulator for
+Three-Dimensional Contact Image Scanner",
 
 #### Talks
 1. [Invited Talk] Tomoya Nakamura, Tomoyoshi Shimobaba, Yuichi Kozawa,  Mohamad Ammar Alsherfawi Aljazaerly, and Tatsuki Tahara, "Coded Imaging under Natural Light via Incoherent Digital Holography and Lensless Optics," SPIE Photonics West (Practical Holography XXXX: Displays, Materials, and Applications), 13917-23, San Francisco, California, USA, Jan. 2026.
