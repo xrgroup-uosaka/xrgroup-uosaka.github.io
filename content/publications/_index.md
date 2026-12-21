@@ -105,6 +105,7 @@ on the Fingernail,” In Proceedings of AsiaHaptics 2026, Demo09,Incheon, Korea,
 1. 河内 穂高, Jose Reinaldo Cunha Santos A V Silva Neto, 八木 康史, 長原 一, 中村 友哉, "符号化開口と拡散事後サンプリングによる単眼距離推定," Optics & Photonics Japan 2026 (AI Optics シンポジウム), 17aGS5, 浜松, Dec. 2026.
 1. 中島 功陽, Shiva Shinaei, 楠山 弘基, 岩井 大輔, 中村 友哉, "フレネルレンズレスカメラを用いたホログラフィックストリーミング," Optics & Photonics Japan 2026, 17pE16, 浜松, Dec. 2026.
 1. 早形友希, 長原一, 岩井大輔, 中村友哉, "密着型三次元画像スキャナの実現に向けた微分可能な屈折率分布型レンズシミュレータの開発", Optics & Photonics Japan 2026, 17pE14, 浜松, Dec. 2026.
+1. 森川理佐子, 岩井大輔, 中村友哉, "ホログラフィックミラーと凸レンズを用いた直立型空中実像表示スクリーンの開発", Optics & Photonics Japan 2026, 17pE15, 浜松, Dec. 2026.
 
 #### 解説記事
 1. 日浦慎作, 岩井大輔, 黒木忍, 延原章平, 溝上陽子, 南本敬史, “質感研究プロジェクトにおける3Dプリンター活用とその効果,” AMフューチャー, Vol.2, No.1, pp. 57-62, 2026.
