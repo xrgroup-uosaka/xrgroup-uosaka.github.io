@@ -36,7 +36,7 @@ Yuxuan Sun, Liwei Chan, Takashi Amesaka, Yuta Sugiura, "AirHook: Simulating 3D S
 1. **Dentsu Lab Tokyo賞(企業賞)**<br>
 清水 聖也, 森田 崇文, 上堀 まい, 伊藤 雄一, 岩井 大輔, 雨坂 宇宙, "TasteFlow Tube: 空気層による味溶液のセグメント化を用いた時系列液体味覚提示," 第34回インタラクティブシステムとソフトウェアに関するワークショップ(WISS2026) 予稿集, pp.141-148, 2026. (2026年12月11日)
 1. **OPJ優秀講演賞**<br>
-森川理佐子, 岩井大輔, 中村友哉, "ホログラフィックミラーと凸レンズを用いた直立型空中実像表示スクリーンの開発", Optics & Photonics Japan 2026, 17pE15, 浜松, Dec. 2026.
+◯森川理佐子, 岩井大輔, 中村友哉, "ホログラフィックミラーと凸レンズを用いた直立型空中実像表示スクリーンの開発", Optics & Photonics Japan 2026, 17pE15, 浜松, Dec. 2026.
 
 #### 著書
 1. Iwai, D., Itoh, Y. (2026). Augmenting Reality with Shitsukan. In: Nishida, S., Nishino, K. (eds) Shitsukan—Understanding and Manipulating Material and Quality Perception. Springer, Singapore.
