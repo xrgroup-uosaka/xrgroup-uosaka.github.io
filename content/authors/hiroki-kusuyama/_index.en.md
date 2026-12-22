@@ -5,7 +5,7 @@ role: JSPS Research Fellow (DC1)<br>JST ACT-X individual researcher<br>Humanware
 social:
   - icon: house
     icon_pack: fas
-    link: https://hirokikusuyama.studio.site/
+    link: https://hirokikusuyama.github.io/
   - icon: google-scholar
     icon_pack: fab
     link: https://scholar.google.com/citations?user=KSb9hQcAAAAJ&hl=ja
